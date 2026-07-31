@@ -1,31 +1,23 @@
 # ==========================
 # Spring Boot / Maven
 # ==========================
-backend/target/
+Backend/files/target/
 *.class
 *.log
-*.jar
-*.war
 
 # ==========================
 # IntelliJ IDEA
 # ==========================
+.idea/
 *.iml
 *.iws
-backend/.idea/
+*.ipr
 
 # ==========================
-# React / Node.js
+# React / Node
 # ==========================
-frontend/node_modules/
-frontend/build/
-frontend/dist/
-
-# ==========================
-# Environment Files
-# ==========================
-.env
-frontend/.env
+Frontend/node_modules/
+Frontend/dist/
 
 # ==========================
 # VS Code
@@ -33,7 +25,13 @@ frontend/.env
 .vscode/
 
 # ==========================
-# Operating System Files
+# Environment Files
+# ==========================
+.env
+*.env
+
+# ==========================
+# OS Files
 # ==========================
 .DS_Store
 Thumbs.db
