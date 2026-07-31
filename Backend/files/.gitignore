@@ -1,0 +1,10 @@
+target/
+*.iml
+*.iws
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+*.class
+*.log
+*.jar
+*.war
